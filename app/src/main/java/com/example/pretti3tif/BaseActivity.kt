@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.pretti3tif.Home.HomeFragment
 import com.example.pretti3tif.Message.MessageFragment
 import com.example.pretti3tif.More.MoreFragment
+import com.example.pretti3tif.Note.NoteFragment
 import com.example.pretti3tif.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -37,6 +38,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
 
