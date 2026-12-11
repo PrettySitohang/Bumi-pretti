@@ -1,5 +1,4 @@
-package com.example.pretti3tif.Home
-
+package com.example.pretti3tif.Home.pertemuan_13
 import android.content.Context.MODE_PRIVATE
 import android.content.Intent
 import android.os.Bundle
@@ -97,6 +96,10 @@ class HomeFragment : Fragment() {
         }
         binding.btnRefresh.setOnClickListener {
             loadCatFact()
+        }
+        binding.btnToThirteenth.setOnClickListener {
+            val intent = Intent(requireContext(), ThirteenthActivity::class.java)
+            startActivity(intent)
         }
 
         loadCatFact()

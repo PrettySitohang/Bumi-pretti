@@ -7,7 +7,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
-import com.example.pretti3tif.Home.HomeFragment
+import com.example.pretti3tif.Home.pertemuan_13.HomeFragment
 import com.example.pretti3tif.Message.MessageFragment
 import com.example.pretti3tif.More.MoreFragment
 import com.example.pretti3tif.Note.NoteFragment
